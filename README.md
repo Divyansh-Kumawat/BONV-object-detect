@@ -52,3 +52,5 @@ Tips
 License & Contact
 -
 This project is provided as-is. For questions or improvements, open an issue or contact the maintainer.
+
+running command- python main.py --video demo2.mp4 --out tracked.mp4       
