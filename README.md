@@ -48,7 +48,8 @@ Tips
 -
 - To customize input, replace `track_log.csv` or modify `main.py` to load a different source.
 - Use `visualization.py` to generate plots for debugging and evaluation.
-
+- Fusion integrated so that we can have a more accuracy during output and we dont have to face unidependency on one method.
+  
 License & Contact
 -
 This project is provided as-is. For questions or improvements, open an issue or contact the maintainer.
